@@ -4,7 +4,7 @@ title: Kept Light Terms of Use
 ---
 # Kept Light Terms of Use
 
-Effective date: October 28, 2026
+Effective date: December 26, 2026
 
 These terms cover your use of the Kept Light iPhone app, published by Morrow Lantern Co. LLC, a limited liability company ("we", "us"). By downloading or using Kept Light you agree to them. If you do not agree, please do not use the app.
 
@@ -14,15 +14,19 @@ You get Kept Light under Apple's standard [Licensed Application End User License
 ## What Kept Light is
 Kept Light is a personal tracking and motivation app for fasting and habits. It is not medical advice, and it is not a substitute for a doctor. Talk to a health professional before you start a fasting schedule, especially a long fast, and if you have a health condition, are pregnant, or have a history of disordered eating. You use the app at your own risk.
 
-## Free access, then Kept Light Plus
-- When you first open the app, you get full access for 14 days. No payment method is needed.
-- After that, a free version continues. It keeps the picture and progress you already built.
-- Kept Light Plus unlocks extra features. The features included in Plus are listed in the app and may change over time, but anything you already started is not taken away.
+If you turn on steps and exercise for Do goals, Kept Light can read today's step count and exercise minutes from Apple Health, with your permission. It does not write to Apple Health. Those numbers stay on your iPhone.
+
+## Free version and Kept Light Plus
+- Kept Light is free to download. There is no trial period.
+- The free version includes all 5 goals and any journey length, fasting, this journey's stats, Today and Lock Screen widgets, export, and your own photo for the first journey.
+- Kept Light Plus is optional. It is an auto-renewing subscription or a one-time purchase through Apple. The features included in Plus are listed in the app and may change over time, but anything you already started is not taken away.
 
 ## Prices and billing
-- Plus is offered as a monthly subscription, a yearly subscription, and a one-time lifetime purchase. The current price and period for each are shown in the app before you buy.
+- Plus is offered as Plus Monthly, a monthly subscription; Plus Yearly, a yearly subscription; and Plus Lifetime, a one-time purchase. The current price and period for each are shown in the app before you buy.
+- Plus Yearly may include a 1-week free introductory offer for eligible users. If you start that offer, Apple charges the yearly price when the free week ends unless you cancel at least 24 hours before it ends. Any unused part of a free introductory offer is forfeited if you buy a subscription.
 - Payment is charged to your Apple ID by Apple. We do not receive or store your payment details.
-- Subscriptions renew automatically until you cancel. You can cancel any time in iOS Settings, under your Apple ID, then Subscriptions. Cancel at least 24 hours before the renewal date to avoid the next charge. Your access continues until the end of the period you already paid for.
+- Subscriptions renew automatically until you cancel. You can manage or cancel a subscription at any time on Apple's [manage subscriptions](https://apps.apple.com/account/subscriptions) page, or in iOS Settings, under your Apple ID, then Subscriptions. Cancel at least 24 hours before the renewal date to avoid the next charge. Your access continues until the end of the period you already paid for.
+- Purchases, renewals, cancellation, and refunds are handled by Apple.
 - The lifetime purchase is paid once and lasts for as long as we offer Kept Light on the App Store.
 - Prices may change. A price change for a subscription follows Apple's rules for notice and consent.
 - Refunds are handled by Apple, under its refund policy. To ask for one, use Apple's "Report a Problem" page.

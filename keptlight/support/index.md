@@ -22,11 +22,13 @@ Please include your iPhone model, iOS version, and what you saw.
 
 **Does Kept Light give medical advice?** No. It is a personal tracking and motivation tool. Talk to a doctor before starting a fasting schedule, especially a long fast or if you have a health condition, are pregnant, or have a history of disordered eating.
 
-**Is Kept Light free?** You get full access for your first 14 days, with no payment method needed. After that, a free version continues with the picture and progress you already built. Kept Light Plus unlocks more features.
+**Is Kept Light free?** Yes. There is no trial period. The free version includes all 5 goals and any journey length, fasting, this journey's stats, Today and Lock Screen widgets, export, and your own photo for the first journey. Kept Light Plus is optional. It is an auto-renewing subscription or a one-time purchase through Apple. The current price is shown in the app.
 
-**What happens to my picture after the 14 days?** Nothing is taken away. A picture you started keeps running to its end, with all its goals and its photo. Plus is needed only to start new pictures with your own photo, add more goals, or use the longer journey lengths.
+**What does Plus add?** Plus is needed to start another journey with your own photo, use the picture widget, and see the calendar of every journey, weekly trends, and fasting length across journeys. A journey you already started keeps its goals, length, and photo.
 
-**How do I cancel a subscription?** Open iOS Settings, tap your name, then Subscriptions, and choose Kept Light Plus. You can also use Settings in the app. Cancel at least 24 hours before it renews. Apple manages billing and refunds.
+**Does Kept Light use Apple Health?** Only if you turn on steps and exercise for Do goals. It can read today's step count and exercise minutes, with your permission. It does not write to Apple Health. Those numbers stay on your iPhone.
+
+**How do I cancel a subscription?** Open iOS Settings, tap your name, then Subscriptions, and choose Kept Light Plus. You can also use Apple's [manage subscriptions](https://apps.apple.com/account/subscriptions) page, or Settings in the app. Cancel at least 24 hours before it renews. Apple manages purchases, renewals, cancellation, and refunds.
 
 **I bought Plus on another phone.** In Settings in the app, tap Restore purchases, signed in with the same Apple ID.
 
